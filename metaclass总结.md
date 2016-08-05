@@ -88,7 +88,7 @@ None
 ## 类创建过程
 ![class_creation_flow](attachment/img/metaclass/class_creation_flow.png)
 
-## metaclass多几次的使用限制
+## metaclass多继承的使用限制
 一个类说拥有的metaclass不允许出现两个叶子节点.比如
 ```python
 >>> class Meta1(type):
